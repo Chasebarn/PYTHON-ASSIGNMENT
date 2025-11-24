@@ -1,0 +1,22 @@
+# Savings Tracker program
+# This program asks how many dollars you saved today
+# Then it estimates how much you will save in 30 days
+
+# Show welcome message
+print("Welcome to my Python program: Savings Tracker")
+
+# Ask the user for input
+user_input = input("How many dollars did you save today? ")
+
+# Try to convert input to a number
+try:
+    daily_savings = float(user_input)
+except ValueError:
+    print("Please enter a number like 5 or 12.5")
+    exit()
+
+# Do a simple calculation
+monthly_savings = daily_savings * 30
+
+# Show the result
+print(f"If you keep saving like this, you will save about {monthly_savings} dollars in 30 days.")
